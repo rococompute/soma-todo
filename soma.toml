@@ -1,0 +1,4 @@
+[project]
+name = "soma_todo"
+version = "0.1.0"
+description = "A TODO web application served by a Soma unikernel"

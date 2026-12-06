@@ -1,0 +1,10 @@
+Import Sandbox.
+
+page : string := "<!doctype html><html lang='en'><title>Soma TODO</title><h1>Soma TODO</h1><p>Starter preview</p></html>".
+
+answer (request : string) : io string :=
+  ret ("HTTP/1.1 200 OK" ++ crlf ++ "Content-Type: text/html; charset=utf-8" ++ crlf ++
+       "Content-Length: " ++ to_string (String.length page) ++ crlf ++
+       "Connection: close" ++ crlf ++ crlf ++ page)%str.
+
+main : io unit := serve 8080 answer.

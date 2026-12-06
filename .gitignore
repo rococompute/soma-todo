@@ -1,0 +1,4 @@
+*.hvt
+_soma/
+.soma-cache/
+_soma-build.log
